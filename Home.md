@@ -1,6 +1,6 @@
-Welcome to the 3DL wiki!
+Welcome to the 3DL knowledge base!
 
-The wiki is parsed to the following categories:
+This wiki is parsed to the following categories:
 
 * [Processing Tools](https://github.com/waterysalesman/scratch/wiki/Documentation)
   * Geometry processing tools, including classical ones and deep learning based ones.
